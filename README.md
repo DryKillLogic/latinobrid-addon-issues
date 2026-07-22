@@ -1,0 +1,40 @@
+# Latinobrid — Reporte de problemas y sugerencias
+
+Repositorio para reportar errores y proponer mejoras del complemento Latinobrid para Stremio.  
+
+## Cómo reportar un problema
+
+Abrí un [issue](https://github.com/DryKillLogic/latinobrid-addon-issues/issues/new) con esta información:
+
+- **Qué esperabas que pasara** y qué pasó en realidad
+- **Nombre de la película o serie** donde ocurrió
+- **Captura de pantalla** si es posible
+- **Plataforma**
+- **Servicio de debrid**
+
+## Qué tipo de problemas reportar
+
+- Contenido sin streams disponibles
+- Audio que no esté en español latino 
+- El addon no carga o se queda en blanco
+- Catálogos vacíos o incompletos
+- Fuentes de video que no reproducen
+
+## Acceso
+
+Podés acceder al complemento desde [acá](https://latinobrid.stremx.net/configure) y al post oficial en Reddit desde [acá](https://www.reddit.com/r/StremioEnEspanol/comments/1uunpul/latinobrid_tus_pel%C3%ADculas_y_series_en_espa%C3%B1ol/)
+
+## Preguntas frecuentes
+
+### ¿Qué significan ⚡ y ⏳ en los streams?
+
+- **⚡** El contenido ya está en caché y se puede ver al instante
+- **⏳** El contenido todavía no está disponible — al hacer clic se envía a la cola de descarga
+
+### ¿Cómo funciona el botón de descarga?
+
+Al hacer clic en un stream ⏳, el addon lo agrega a tu cuenta del servicio de descarga (TorBox u Offcloud) para que se procese. Una vez completado, el stream aparece con ⚡.
+
+### ¿Qué servicios de debrid son compatibles?
+
+TorBox y Offcloud. Necesitás tu propia clave de API.
