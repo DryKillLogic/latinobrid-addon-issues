@@ -33,7 +33,7 @@ Podés acceder al complemento desde [acá](https://latinobrid.stremx.net/configu
 
 ### ¿Cómo funciona el botón de descarga?
 
-Al hacer clic en un stream ⏳, el addon lo agrega a tu cuenta del servicio de descarga (TorBox u Offcloud) para que se procese. Una vez completado, el stream aparece con ⚡.
+Al hacer clic en un stream ⏳, el addon lo agrega a tu cuenta del servicio de descarga (TorBox, Premiumize u Offcloud) para que se procese. Una vez completado, el stream aparece con ⚡.
 
 ### ¿Qué servicios de debrid son compatibles?
 
