@@ -16,7 +16,7 @@ Abrí un [issue](https://github.com/DryKillLogic/latinobrid-addon-issues/issues/
 
 - Contenido sin streams disponibles
 - Audio que no esté en español latino 
-- El addon no carga o se queda en blanco
+- El complemento no carga o se queda en blanco
 - Catálogos vacíos o incompletos
 - Fuentes de video que no reproducen
 
@@ -33,8 +33,8 @@ Podés acceder al complemento desde [acá](https://latinobrid.stremx.net/configu
 
 ### ¿Cómo funciona el botón de descarga?
 
-Al hacer clic en un stream ⏳, el addon lo agrega a tu cuenta del servicio de descarga (TorBox, Premiumize u Offcloud) para que se procese. Una vez completado, el stream aparece con ⚡.
+Al hacer clic en un stream ⏳, el addon lo agrega a tu cuenta del servicio de descarga (TorBox, Premiumize u Offcloud) para que se procese. Una vez completado, el stream aparece con un ⚡.
 
 ### ¿Qué servicios de debrid son compatibles?
 
-TorBox y Offcloud. Necesitás tu propia clave de API.
+TorBox, Premiumize y Offcloud. Necesitás tu propia clave de API.
