@@ -1,6 +1,6 @@
 # Latinobrid/Castellanobrid — Reporte de problemas y sugerencias
 
-Repositorio para reportar errores y proponer mejoras del complemento Latinobrid para Stremio.  
+Repositorio para reportar errores y proponer mejoras del complemento Latinobrid/Castellanobrid para Stremio.  
 
 ## Cómo reportar un problema
 
@@ -11,6 +11,7 @@ Abrí un [issue](https://github.com/DryKillLogic/latinobrid-addon-issues/issues/
 - **Captura de pantalla** si es posible
 - **Plataforma**
 - **Servicio de debrid**
+- **Complemento** (Latinobrid o Castellanobrid)
 
 ## Qué tipo de problemas reportar
 
