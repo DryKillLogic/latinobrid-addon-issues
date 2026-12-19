@@ -1,4 +1,4 @@
-# Latinobrid — Reporte de problemas y sugerencias
+# Latinobrid/Castellanobrid — Reporte de problemas y sugerencias
 
 Repositorio para reportar errores y proponer mejoras del complemento Latinobrid para Stremio.  
 
@@ -15,14 +15,14 @@ Abrí un [issue](https://github.com/DryKillLogic/latinobrid-addon-issues/issues/
 ## Qué tipo de problemas reportar
 
 - Contenido sin streams disponibles
-- Audio que no esté en español latino 
+- Audio que no esté en español
 - El complemento no carga o se queda en blanco
 - Catálogos vacíos o incompletos
 - Fuentes de video que no reproducen
 
 ## Acceso
 
-Podés acceder al complemento desde [acá](https://latinobrid.stremx.net/configure) y al post oficial en Reddit desde [acá](https://www.reddit.com/r/StremioEnEspanol/comments/1uunpul/latinobrid_tus_pel%C3%ADculas_y_series_en_espa%C3%B1ol/)
+Podés acceder a Latinobrid lo hacen desde [acá](https://latinobrid.stremx.net/configure) o a Castellanobrid desde [acá](https://castellanobrid.stremx.net/configure). Los posts oficiales en Reddit desde [acá](https://www.reddit.com/r/StremioEnEspanol/comments/1uunpul/latinobrid_tus_pel%C3%ADculas_y_series_en_espa%C3%B1ol/) (Latinobrid) o [acá](https://www.reddit.com/r/StremioEnEspanol/comments/1yjdto1/castellanobrid_tus_pel%C3%ADculas_y_series_favoritas/) (Castellanobrid)
 
 ## Preguntas frecuentes
 
